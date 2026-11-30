@@ -12,6 +12,7 @@ Each extension operates independently and has its own dedicated privacy policy d
 | CineWall for YouTube | [cinewall/PRIVACY_POLICY.md](cinewall/PRIVACY_POLICY.md) | [cinewall/README.md](cinewall/README.md) |
 | Multi Links Open | [Multi-Links-Open/PRIVACY_POLICY.md](Multi-Links-Open/PRIVACY_POLICY.md) | [Multi-Links-Open/README.md](Multi-Links-Open/README.md) |
 | Personal Tab | [Personal-Tab/PRIVACY_POLICY.md](Personal-Tab/PRIVACY_POLICY.md) | [Personal-Tab/README.md](Personal-Tab/README.md) |
+| PinBulk | [PinBulk/PRIVACY_POLICY.md](PinBulk/PRIVACY_POLICY.md) | [PinBulk/README.md](PinBulk/README.md) |
 
 ## Important
 
@@ -30,7 +31,10 @@ Trishul17Tech-Browser-Extensions-Privacy-Policy/
 ├── search-select/
 │   ├── PRIVACY_POLICY.md
 │   └── README.md
-└── cinewall/
+├── cinewall/
+│   ├── PRIVACY_POLICY.md
+│   └── README.md
+└── PinBulk/
     ├── PRIVACY_POLICY.md
     └── README.md
 ```
