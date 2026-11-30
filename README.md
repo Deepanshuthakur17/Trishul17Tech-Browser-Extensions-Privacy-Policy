@@ -13,6 +13,7 @@ Each extension operates independently and has its own dedicated privacy policy d
 | Multi Links Open | [Multi-Links-Open/PRIVACY_POLICY.md](Multi-Links-Open/PRIVACY_POLICY.md) | [Multi-Links-Open/README.md](Multi-Links-Open/README.md) |
 | Personal Tab | [Personal-Tab/PRIVACY_POLICY.md](Personal-Tab/PRIVACY_POLICY.md) | [Personal-Tab/README.md](Personal-Tab/README.md) |
 | PinBulk | [PinBulk/PRIVACY_POLICY.md](PinBulk/PRIVACY_POLICY.md) | [PinBulk/README.md](PinBulk/README.md) |
+| WikiDaily | [WikiDaily/PRIVACY_POLICY.md](WikiDaily/PRIVACY_POLICY.md) | [WikiDaily/README.md](WikiDaily/README.md) |
 
 ## Important
 
@@ -34,7 +35,10 @@ Trishul17Tech-Browser-Extensions-Privacy-Policy/
 ├── cinewall/
 │   ├── PRIVACY_POLICY.md
 │   └── README.md
-└── PinBulk/
+├── PinBulk/
+│   ├── PRIVACY_POLICY.md
+│   └── README.md
+└── WikiDaily/
     ├── PRIVACY_POLICY.md
     └── README.md
 ```
